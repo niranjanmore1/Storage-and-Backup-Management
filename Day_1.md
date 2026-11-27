@@ -69,34 +69,6 @@ p            # print table to verify
 w            # write changes and exit
 ```
 
-### One-shot (non-interactive)
-
-```bash
-sudo fdisk /dev/nvme0n2 << 'FDISK'
-o
-n
-p
-1
-
-+5G
-n
-e
-2
-
-
-n
-l
-
-+10G
-n
-l
-
-
-p
-w
-FDISK
-```
-
 ### Verify
 
 ```bash
