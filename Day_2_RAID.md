@@ -27,6 +27,9 @@ RAID combines multiple physical disks into one logical unit to get **performance
 
 ### RAID 1 (Mirroring)
 - **Min disks:** 2
+- **Data Written On One Hard Disk is Written To Second Hard Disk**
+- **If One Hard Disk Fails Then The Data is Accessed from the Second Disk**
+- **Improves The Read Operation Speed**
 - **Capacity:** 50% (size of one disk with 2 disks)
 - **Fault tolerance:** Survives N−1 disk failures.
 - **Performance:** Good reads (can read from either disk), writes at single-disk speed.
